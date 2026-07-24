@@ -1,31 +1,38 @@
 const projects = [
   {
-    title: "Signify - Dynalite Design Studio",
+    title: "Internal Retail Application",
     description:
-      "A robust frontend design configuration platform utilizing signals and a standalone library of 30+ reusable UI components.",
+      "Built 30+ reusable, accessible UI components for an internal retail platform. Improved performance via lazy loading, memoization, and optimized GraphQL queries, reducing over-fetching and speeding up load times.",
     image: "",
-    tags: ["Angular 20+", "TypeScript", "Tailwind CSS"],
+    tags: ["React.js", "Redux", "React Hooks", "TypeScript", "GraphQL"],
   },
   {
-    title: "UST Health Proof",
+    title: "Signify - Dynalite Design Studio",
     description:
-      "Engineered the frontend interface for healthcare web applications, translating wireframes into pixel-perfect UI components and optimizing client-side performance.",
+      "A frontend design configuration platform built with Angular 20+ signals, standalone components, and lazy-loaded feature flows. Includes a reusable library of 30+ OnPush components using a container/presentational architecture, backed by 90% unit test coverage.",
     image: "",
-    tags: ["Drupal", "Twig", "SCSS", "JavaScript"],
+    tags: ["Angular 20+", "TypeScript", "Tailwind CSS", "Karma/Jasmine"],
   },
   {
     title: "Anthem - Elevance Health",
     description:
-      "Developed the frontend UI for accessible healthcare assessment tools, implementing the client-side screens and integration for secure MFA and SSO workflows.",
+      "Engineered reusable AEM components for healthcare assessment and guidance tools across multiple brands. Implemented secure MFA recovery and SSO workflows, achieving 100% cross-browser stability on iOS/Safari and desktop.",
     image: "",
-    tags: ["AEM", "HTML", "CSS", "jQuery"],
+    tags: ["AEM", "HTML", "CSS", "jQuery", "JavaScript"],
   },
   {
-    title: "Infosys-PNB Mobile Banking",
+    title: "Finacle - Wealth Management Portal",
     description:
-      "A secure, cross-platform mobile banking frontend built with custom prefabs and client-side REST API integrations.",
+      "Built the RM Web Portal, a wealth management application, using React.js for relationship managers to view and act on client data.",
     image: "",
-    tags: ["React Native", "Wavemaker"],
+    tags: ["React.js", "JavaScript"],
+  },
+  {
+    title: "Mobile Banking Application - Infosys-PNB",
+    description:
+      "A secure, cross-platform banking app built with Wavemaker and React Native, featuring custom prefabs, REST API integration, and accessibility-compliant screens.",
+    image: "",
+    tags: ["React Native", "Wavemaker", "REST APIs"],
   },
 ];
 

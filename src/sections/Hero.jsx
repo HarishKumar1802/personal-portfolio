@@ -54,6 +54,8 @@ const skills = [
   "Postman",
   "Bitbucket",
   "Wavemaker",
+  "React Testing Library",
+  "Next.js"
 ];
 
 const Hero = () => {
@@ -109,8 +111,8 @@ const Hero = () => {
                 Contact Me <ArrowRight className="w-5 h-5" />
               </Button>
               <AnimatedBorderButton
-                href="/Harish-Kumar-CV.pdf"
-                download="Harish-Kumar-CV.pdf"
+                href="/Harish_Kumar_Resume.pdf"
+                download="Harish_Kumar_Resume.pdf"
               >
                 <Download className="w-5 h-5" />
                 Download CV

@@ -4,7 +4,7 @@ const experiences = [
     role: "Developer II - Software Engineer",
     company: "Moonraft (Acquired by UST Global)",
     description:
-      "Developing an Angular 20+ design configuration platform using signals and standalone components. Engineered the frontend UI layer for Drupal web applications utilizing JavaScript (ES6), jQuery, Twig, and SCSS.",
+      "Developed an Angular 20+ design configuration platform using signals and standalone components. Engineered the frontend UI layer for Drupal web applications utilizing JavaScript (ES6), jQuery, Twig, and SCSS. Built reusable, accessible UI components and optimized performance through lazy loading, memoization, and GraphQL query optimization in React JS.",
     technologies: ["Angular 20+", "TypeScript", "JavaScript", "jQuery", "SCSS"],
     current: true,
   },
